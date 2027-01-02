@@ -6,15 +6,26 @@ A browser-based wiki for the Continent of Alerion. Read online or keep a complet
 Anyone with this link can read it in a browser. Refresh the page to pick up a
 new build. The working reader can advance between downloadable releases.
 
-## Alpha v0.45 · Continental geography
+## Alpha v0.5a · Acadia, Thornmark and Wraithtown
 
-[Download the offline reader](https://raw.githubusercontent.com/TovliHTX/Hephaestion/v0.45/downloads/Hephaestion-Reader-Alpha-v0.45.zip)
-· [Release notes](https://github.com/TovliHTX/Hephaestion/releases/tag/v0.45)
-· [Reader in this repository](releases/v0.45/Hephaestion.html)
+[Download the offline reader](https://raw.githubusercontent.com/TovliHTX/Hephaestion/v0.5a/downloads/Hephaestion-Reader-Alpha-v0.5a.zip)
+· [Release notes](https://github.com/TovliHTX/Hephaestion/releases/tag/v0.5a)
+· [Reader in this repository](releases/v0.5a/Hephaestion.html)
 
 Extract the ZIP and open `Hephaestion.html` in a browser. The single file
 contains the articles, illustrations, map and timeline. It works without
 a server or internet connection. Keep the ZIP for this exact edition.
+
+### Follow the southern succession
+
+Start with the [Kingdom of Acadia](https://hephastion.creativechameleon9.chatgpt.site/#article/aca-kingdom-of-acadia).
+Read about **Gareth III**, then compare the claims to his crown and follow the
+First War of Three Crowns in the **Book of Time**. For a view from the coast,
+look up **Aldwin Blackwater** and the Free City of Wraithtown.
+
+The **World Codex** now has 343 articles. This edition adds six entries on
+the southern realms, the city of Acadia and its bay, plus 31 biographies
+and 13 events. The **Book of Time** has 40 dated and two undated entries.
 
 ### Explore the map
 
@@ -40,19 +51,16 @@ details pane. **Location map** on the article takes you back to that feature.
 
 ### More to explore
 
-- **World Codex** contains 293 articles. The 16 additions cover the five
-  satrapies, the islands of Telamon and Veyra, Stone-Crown and Thorngate
-  passes, the Eastern Mountain Range, the Great Eastern Forest, the Sindar
-  and Plesian rivers, lakes Drunii and Sindar, and Shipbreaker Bay.
-  Links from 46 earlier articles lead into these entries.
-- **The Book of Time** includes 27 dated entries and two without confirmed
-  dates. Select **History (eras)** to find early Mistmere history, including
+- In the **Book of Time**, select **History (eras)** to find early
+  Mistmere history, including
   The First Moorings and The Encroachment.
 - **Continent of Alerion** alternates between the animated capital scenes
   of Mistmere and Pella when you return home. Both respect reduced motion.
 
 ### Previous readers
 
+[Alpha v0.45](https://github.com/TovliHTX/Hephaestion/releases/tag/v0.45)
+linked all 56 map destinations to articles and added the Imperial satrapies.
 [Alpha v0.4c](https://github.com/TovliHTX/Hephaestion/releases/tag/v0.4c)
 introduced the Imperial map and restored early Mistmere history.
 [Alpha v0.4b](https://github.com/TovliHTX/Hephaestion/releases/tag/v0.4b)
@@ -68,7 +76,7 @@ introduced the illustrated continent.
 
 The [repository-root reader](Hephaestion.html) and the examples below use
 non-canon sample content for development and testing. For the full Alerion
-reader, use [releases/v0.45/Hephaestion.html](releases/v0.45/Hephaestion.html).
+reader, use [releases/v0.5a/Hephaestion.html](releases/v0.5a/Hephaestion.html).
 
 ### Capital scenes and faction articles
 
@@ -159,7 +167,7 @@ need review. [See an example mapping with a synthetic record](examples/registry-
 
 The development sample reader embeds the
 [unlabeled map](src/artwork/alerion.webp) from Alpha v0.25. Use the
-[Alpha v0.45 reader](releases/v0.45/Hephaestion.html) for the interactive
+[Alpha v0.5a reader](releases/v0.5a/Hephaestion.html) for the interactive
 map of Mistmere and the Empire.
 
 ### Maps with linked locations
@@ -288,7 +296,7 @@ breaks. Older backups without this object use the defaults shown above.
 Use Node.js 22 or newer. Run `npm ci` once and set `HEPHAESTION_BROWSER`
 if your Chromium-family browser is installed in a custom location.
 
-The [Alpha v0.45 reader](releases/v0.45/Hephaestion.html) is a self-contained
+The [Alpha v0.5a reader](releases/v0.5a/Hephaestion.html) is a self-contained
 release snapshot. The development commands below leave it unchanged.
 
 - `npm run build:mistmere` creates `releases/v0.3b/Hephastion.html` from
